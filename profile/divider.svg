@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40">
+<style>.sun{animation:roll 9s linear infinite}@keyframes roll{from{transform:translateX(-40px)}to{transform:translateX(1240px)}}</style>
+<path d="M0 26 H1200" stroke="#D9784C" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round" opacity="0.6"/>
+<g class="sun"><path d="M-12 26 A12 12 0 0 1 12 26 Z" fill="#D9784C"/><path d="M0 8 V3 M-9 12 L-12 9 M9 12 L12 9" stroke="#D9784C" stroke-width="2.5" stroke-linecap="round"/></g>
+</svg>
